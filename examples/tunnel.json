@@ -1,0 +1,13 @@
+{
+  "ingresses": [
+    {
+      "udp": "192.0.2.10:9000",
+      "tls": "192.0.2.10:443",
+      "cover": "cover.example.com",
+      "cdn": "https://front.example.com/assets/REPLACE_WITH_RANDOM_PATH",
+      "key": "REPLACE_WITH_INGRESS_PUBLIC_HEX"
+    }
+  ],
+  "egress": "198.51.100.20:9100",
+  "egress_key": "REPLACE_WITH_EGRESS_PUBLIC_HEX"
+}

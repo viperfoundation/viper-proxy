@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "ingresses": [
+    {
+      "udp": "192.0.2.10:9000",
+      "key": "REPLACE_WITH_INGRESS_PUBLIC_HEX"
+    }
+  ]
+}

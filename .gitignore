@@ -1,0 +1,13 @@
+/run/
+/report/
+/research/
+*.key
+*.pem
+*.p8
+*.p12
+*.pcap
+*.log
+.env*
+/tunnel.json
+/list.json
+/signed.json
